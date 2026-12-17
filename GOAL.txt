@@ -13,3 +13,7 @@ Chỉ đánh dấu hoàn thành khi điện thoại và robot thật chạy hế
 ## Sau khi nghiệm thu 1.0
 
 Tiếp tục từ bằng chứng kiểm thử và phản hồi của 1.0. Ưu tiên sửa lỗi và cải thiện có số đo ở các bản 1.x trong phạm vi được giao, giữ khả năng cập nhật, lưu dữ liệu và kết nối robot. Đề xuất phạm vi 2.0 từ nhu cầu thực tế, định rõ mục tiêu, tiêu chí nghiệm thu và các điểm cần chủ dự án xác nhận. Tiếp tục các phần đã được giao. Lưu checkpoint để một phiên khác có thể tiếp nối nếu còn bước phụ thuộc thiết bị, quyền hoặc quyết định.
+
+## APK và chữ ký
+
+APK đã ký v0.8.0 để cài và đối chiếu nằm tại https://github.com/caculatorez/ValiPocket-Pro-Handoff/releases/download/android-v0.8.0/ValiPocket-v0.8.0-debug.apk. Thông tin chứng thư, mã SHA-256 và quy trình ký nằm tại https://github.com/caculatorez/ValiPocket-Pro-Handoff/blob/main/SIGNING.md. Để cài đè người dùng hiện tại, dùng cùng mã ứng dụng và môi trường ký được ủy quyền. Đối chiếu chứng thư của bản mới với APK v0.8.0 trước khi phát hành. Chứng thư công khai giúp xác minh chữ ký.
