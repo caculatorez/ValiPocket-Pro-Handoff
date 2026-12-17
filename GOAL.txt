@@ -1,6 +1,7 @@
 Nguồn bàn giao công khai: https://github.com/caculatorez/ValiPocket-Pro-Handoff
-Tải gói ZIP: https://github.com/caculatorez/ValiPocket-Pro-Handoff/releases/download/handoff-2026-12-17/ValiPocket-Handoff-Pro-2026-12-17.zip
-Hãy tải và đọc gói trên. Bắt đầu theo nội dung mục tiêu dưới đây.
+ZIP gốc v0.8.0 để đối chiếu: https://github.com/caculatorez/ValiPocket-Pro-Handoff/releases/download/handoff-2026-12-17/ValiPocket-Handoff-Pro-2026-12-17.zip
+Mốc mới nhất được ghi nhận là v0.9.2, mã phiên bản 71. Đọc https://github.com/caculatorez/ValiPocket-Pro-Handoff/blob/main/CHECKPOINT.md và xem sổ tay ở docs/So_tay_ValiPocket_0.9.2.pdf.
+Ưu tiên mã nguồn 0.9.2 từ gói bàn giao được cấp hoặc nhánh riêng đã xác minh mới hơn. Khi chỉ có ZIP công khai v0.8.0, ghi rõ chênh lệch và giữ nguyên phần việc 0.9.2. Không tạo ứng dụng khác. Không coi nhật ký giả lập hay kết quả dựng là nghiệm thu máy thật.
 
 Hoàn thành ValiPocket của ValiCalc đến bản ứng viên 1.0 có thể bàn giao. Android Brain và robot ESP32 phải kết nối thật, hội thoại tiếng Việt offline, vận hành ổn định và được tối ưu bằng số đo. Đọc BAT_DAU.md và NGHIEM_THU.md trong gói bàn giao. Repo riêng tư là caculatorez/ValiPocket-Android. Tiếp tục từ nhánh valipocket/intelligent-companion-v0.8 tại cd9ddb4 hoặc bản mới hơn đã được xác minh. Giữ Gemma 4 E2B, Signature H với Trúc Ly 16 bước, dữ liệu người dùng và khả năng cài đè.
 

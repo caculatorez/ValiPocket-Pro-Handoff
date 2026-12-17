@@ -18,3 +18,11 @@ apksigner verify --verbose --print-certs ValiPocket-v0.8.0-debug.apk
 ```
 
 Trước khi phát hành thương mại, đưa quyết định về khóa release và kế hoạch cập nhật người dùng beta vào cổng nghiệm thu 1.0.
+
+## Cập nhật nội bộ từ 0.8.0 lên 0.9.2
+
+Giữ nguyên mã gói và dùng môi trường ký gốc. Trong gói cập nhật do chủ dự án quản lý, chạy `KY_CAP_NHAT.cmd` trên máy Windows có Java 17 trở lên. Công cụ từ chối ký khi chứng thư khác và chỉ xuất `ValiPocket_0.9.2.apk` sau khi xác minh chữ ký. Chưa có kết quả chạy công cụ với khóa gốc trên Windows.
+
+1. Đối chiếu người ký của cả hai bản với SHA-256 chứng thư ở trên. Không đưa keystore, mật khẩu, mã ghép robot hoặc firmware chứa khóa lên GitHub.
+2. Nếu điện thoại có app gốc, chỉ tiếp tục khi Android đề nghị **Cập nhật**. Khi hệ thống báo xung đột, giữ nguyên ứng dụng và dữ liệu.
+3. Xác nhận lịch sử, hồ sơ, trí nhớ và dữ liệu mô hình. Ghi lại kết quả trên đúng máy. AAB chưa ký chỉ dùng để chuẩn bị phát hành.
