@@ -1,0 +1,15 @@
+Nguồn bàn giao công khai: https://github.com/caculatorez/ValiPocket-Pro-Handoff
+Tải gói ZIP: https://github.com/caculatorez/ValiPocket-Pro-Handoff/releases/download/handoff-2026-12-17/ValiPocket-Handoff-Pro-2026-12-17.zip
+Hãy tải và đọc gói trên. Bắt đầu theo nội dung mục tiêu dưới đây.
+
+Hoàn thành ValiPocket của ValiCalc đến bản ứng viên 1.0 có thể bàn giao. Android Brain và robot ESP32 phải kết nối thật, hội thoại tiếng Việt offline, vận hành ổn định và được tối ưu bằng số đo. Đọc BAT_DAU.md và NGHIEM_THU.md trong gói bàn giao. Repo riêng tư là caculatorez/ValiPocket-Android. Tiếp tục từ nhánh valipocket/intelligent-companion-v0.8 tại cd9ddb4 hoặc bản mới hơn đã được xác minh. Giữ Gemma 4 E2B, Signature H với Trúc Ly 16 bước, dữ liệu người dùng và khả năng cài đè.
+
+Xác lập baseline trên điện thoại, hoàn thiện v0.9 cho người dùng, làm firmware và adapter Robot Protocol v1, ghép Android với robot thật ở EVT, rồi hoàn thiện DVT, chuẩn bị PVT và bộ hồ sơ ứng viên 1.0. Android giữ trí nhớ và suy luận. Robot xử lý nút, biểu cảm, mic, loa và trạng thái cục bộ khi mất kết nối. Hoàn thành luồng nói hai chiều, ngắt lời, ghép nối lại, khởi động lại và hoạt động trong mạng cục bộ khi mất WAN. Dùng simulator và kiểm thử tự động để tiếp tục khi phần cứng đang vắng. Nếu chủ dự án cũng muốn kết nối Windows Brain v0.3, xác nhận phạm vi rồi bổ sung qua adapter dùng chung giao thức, với Android là chế độ sử dụng độc lập.
+
+Đo trước và sau trên cùng thiết bị, cùng kịch bản. Ghi P50/P95 từ ngừng nói đến âm thanh đầu tiên, RTF, RAM, CPU, nhiệt, pin, băng thông và độ ổn định. Tối ưu nút thắt có số đo và kiểm tra lại chất lượng tiếng Việt, Signature H, hàng đợi, quyền mic, trí nhớ và khả năng phục hồi. Chốt ngân sách theo thiết bị mục tiêu và dừng tối ưu khi đạt tiêu chí đã ghi cùng bằng chứng. Cập nhật CHECKPOINT.md sau mỗi mốc. Chủ động sửa, build, test, lưu log đã làm sạch và đẩy nhánh làm việc. Chỉ phát hành APK và firmware nội bộ khi các cổng tự động và cài đặt tương ứng đã qua.
+
+Chỉ đánh dấu hoàn thành khi điện thoại và robot thật chạy hết luồng nghiệm thu, cài đè giữ dữ liệu, ít nhất 20 lượt liên tục đạt, ghép lại và dừng phát hoạt động, có báo cáo tối ưu, mẫu cấu hình và hướng dẫn tái lập, cùng APK, firmware và hồ sơ phát hành. Ghi rõ cái gì đã chứng minh trên simulator và cái gì đã đo trên thiết bị thật. Khi thiếu quyền, thiết bị, linh kiện, phép thử an toàn hoặc xác nhận thương mại, hoàn tất mọi việc độc lập rồi ghi blocker cụ thể, bằng chứng và bước tiếp tục. Giữ repo phát triển ValiPocket-Android riêng tư. Chờ chủ dự án xác nhận trước thao tác có chi phí, công bố thương mại hoặc xử lý dữ liệu cá nhân ngoài phạm vi cho phép.
+
+## Sau khi nghiệm thu 1.0
+
+Tiếp tục từ bằng chứng kiểm thử và phản hồi của 1.0. Ưu tiên sửa lỗi và cải thiện có số đo ở các bản 1.x trong phạm vi được giao, giữ khả năng cập nhật, lưu dữ liệu và kết nối robot. Đề xuất phạm vi 2.0 từ nhu cầu thực tế, định rõ mục tiêu, tiêu chí nghiệm thu và các điểm cần chủ dự án xác nhận. Tiếp tục các phần đã được giao. Lưu checkpoint để một phiên khác có thể tiếp nối nếu còn bước phụ thuộc thiết bị, quyền hoặc quyết định.
